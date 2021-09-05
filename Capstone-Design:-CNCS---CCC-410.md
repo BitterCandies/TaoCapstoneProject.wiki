@@ -1,4 +1,3 @@
-# Capstone Design: CNCS - CCC-410
 ## Potential Topic Ideas
 ### Ransomware Defense for Small Organizations
 * Following this path would specifically mean working with the Leahy Center and the small organizations they may be in contact with to identify ransomware attack strategies and bolster defenses against those strategies.
