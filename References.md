@@ -1,0 +1,22 @@
+| | Citation |
+| -- | -- |
+| [1](references#1) | [Reference 1](). 
+|  | Note 1 |
+| [2](references#2) | [Reference 2]().
+| |  Note 2 |
+| [3](references#3) | [Reference 3](). 
+| | Note 3 |
+| [4](references#4) | [Reference 4]().
+| | Note 4 |
+| [5](references#5) | [Reference 5]().
+| | Note 5 |
+| [6](references#6) | [Reference 6]().
+| | Note 6 |
+| [7](references#7) | [Reference 7]().
+| | Note 7 |
+| [8](references#8) | [Reference 8]().
+| | Note 8 |
+| [9](references#9) | [Reference 9]().
+| | Note 9 |
+| [10](references#10) | [Reference 10]().
+| | Note 10 |
