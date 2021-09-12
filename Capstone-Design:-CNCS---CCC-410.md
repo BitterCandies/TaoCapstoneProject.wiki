@@ -7,3 +7,7 @@
 * This idea specifically works on Champlain College's network (Cyber.local) with Professor Devin P. It would mainly entail the monitoring and management of the computers on campus which are connected to Cyber.local.
 * Network management is base knowledge that any cybersecurity professional should understand. Even if they are not necessarily managing the network themselves, it becomes extremely helpful to be able to easily and quickly understand how the network is managed and monitored. We've done some virtual work managing networks but I think it would be great to have hands-on experience even with just a smaller, real life network of computers.
 * Since this project would be under the watch of Devin P., I plan on following any given instruction and learning along the way what it's like to deal with a real network. 
+
+***
+
+## Mind Map of Ransomware Defense for Small Organizations
