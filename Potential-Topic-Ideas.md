@@ -1,4 +1,3 @@
-## Potential Topic Ideas
 ### Ransomware Defense for Small Organizations
 * Following this path would specifically mean working with the Leahy Center and the small organizations they may be in contact with to identify ransomware attack strategies and bolster defenses against those strategies.
 * Ransomware attackers are getting bolder by the day, and many companies of all sizes fall victim to ransomware attacks. If they are not already one of the most common cyber attack against companies, they are rising and so I am interested in focusing on defense against them.
