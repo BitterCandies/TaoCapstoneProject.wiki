@@ -3,5 +3,6 @@ I'm a Computer Networking and Cyber Security major at Champlain College. This is
 ## Capstone Design - 410
 ### [Potential Ideas](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Potential-Topic-Ideas)
 ### [Ransomware Defense Decomposition](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Decomposition-of-Ransomware-Defense-for-Small-Organizations)
+### [References](https://github.com/BitterCandies/TaoCapstoneProject/wiki/References)
 ## Capstone Implementation
 Coming Soon
