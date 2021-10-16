@@ -1,6 +1,6 @@
 ![MindMap](https://github.com/BitterCandies/TaoCapstoneProject/blob/main/Capstone%20MindMap.png)
-## LCDI
-The LCDI may help us specifically in our work as we connect to the local organizations in our area.
+## Leahy Center
+The Leahy Center may help us specifically in our work as we connect to the local organizations in our area.
 ## Small Organizations
 These may be the organizations we'll be giving guidance to in ransomware defense.
 ### Knowledge Level
