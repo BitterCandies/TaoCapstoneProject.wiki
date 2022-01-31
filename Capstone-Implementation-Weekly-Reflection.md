@@ -1,4 +1,4 @@
-## Week 02 Reflection
+### Week 02 Reflection
 
 In terms of overall accomplishments, I created a final document for our guide, where we will be able to modify or refer to our final table of contents. If there's anything we feel we need to add along the way of our work, we could do that, or if we feel we need to remind ourselves of what we're on course to work on, it will be there.
 
