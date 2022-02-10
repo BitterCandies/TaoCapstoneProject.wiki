@@ -7,3 +7,8 @@ In regards to issues encountered, the only issue I can think of is that the COVI
 Creating the final document, which only has a table of contents for now, really put into perspective the size of our project, which was one of the points of creating the document. This will be useful motivation wise.
 
 I'm going to gear up to focus even more on this upcoming week of work. 
+
+### Week 03 Reflection
+Honestly, not much got done and I acknowledge that. I have missed a few meetings, unfortunately. I’m unsure if it’s just me, but besides those meetings, it seems as though everyone else is struggling these first few weeks as well.
+
+In terms of fixing my own issues, I think my best bet would be to pick up a proper daily routine. It’s been hard going from online to in-person to flipping back and forth, which id because people get COVID or have other things to do that they can’t miss. The capstone class itself isn’t really consistent either, which is not going to be good for me to deal with. I think I could simply choose a time to meet each week with my advisor as part of a routine to keep myself in check.
