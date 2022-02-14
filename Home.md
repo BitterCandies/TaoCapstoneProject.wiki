@@ -7,5 +7,5 @@ I'm a Computer Networking and Cyber Security major at Champlain College. This is
 ### [Ransomware Defense Design Project 2 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Design-Project-2-Demonstration)
 ### [Abstract, Problem, and Purpose](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Abstract,-Problem,-and-Purpose)
 ### [References](https://github.com/BitterCandies/TaoCapstoneProject/wiki/References)
-## Capstone Implementation
-Coming Soon
+## Capstone Implementation - 412
+### [Capstone Implementation Weekly Reflection](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Capstone-Implementation-Weekly-Reflection)
