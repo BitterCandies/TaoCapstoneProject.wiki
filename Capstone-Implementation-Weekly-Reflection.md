@@ -12,3 +12,6 @@ I'm going to gear up to focus even more on this upcoming week of work.
 Honestly, not much got done and I acknowledge that. I have missed a few meetings, unfortunately. I’m unsure if it’s just me, but besides those meetings, it seems as though everyone else is struggling these first few weeks as well.
 
 In terms of fixing my own issues, I think my best bet would be to pick up a proper daily routine. It’s been hard going from online to in-person to flipping back and forth, which id because people get COVID or have other things to do that they can’t miss. The capstone class itself isn’t really consistent either, which is not going to be good for me to deal with. I think I could simply choose a time to meet each week with my advisor as part of a routine to keep myself in check.
+
+### Week 04 Reflection
+Got to some meetings this time, at least. We checked in again with Joe Williams and Joe Eastman. Next step is more meetings with the team. Unfortunately it's still suffering with illness in a couple of members, but that can't be allowed to stop us any longer, so lesson learned, we'll have to pick up more on work non-tandem. I'll be working next to think about the structure of our guide.
