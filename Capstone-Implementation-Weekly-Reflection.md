@@ -19,3 +19,8 @@ Got to some meetings this time, at least. We checked in again with Joe Williams 
 Next step is more meetings with the team in and of itself. Unfortunately it's still suffering with illness in a couple of members, but that can't be allowed to stop us any longer, so lesson learned, we'll have to pick up more on work non-tandem. I'll be working next to think about the structure of our guide.
 
 **The project isn't going to do itself.**
+
+### Week 05 Reflection
+I'm actually doing a bit better this week than I was before. I've started some work on our official guide document just to at least get something rolling. I'm going to write some draft pieces for the guide and also compile a list of four existing ransomwares and ransomware groups and do a couple paragraphs on each, as well as look to see if there are any videos on the ransomwares. This isn't where we should be at this point, but it's farther than we were before, so I'd like to say it counts towards something. 
+
+I think one of the issues I'm personally having, besides the issues made clear in Week 03 and 04, is how long our guide should really be and what exactly should be included in which sections. A portion of the guide doesn't even require the use of our testing environment, as it would just be about teaching awareness and having basic work practices like locking the computer every time you step away, etc. 
