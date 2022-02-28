@@ -26,3 +26,10 @@ I'm actually doing a bit better this week than I was before. I've started some w
 I think one of the issues I'm personally having, besides the issues made clear in Week 03 and 04, is how long our guide should really be and what exactly should be included in which sections. A portion of the guide doesn't even require the use of our testing environment, as it would just be about teaching awareness and having basic work practices like locking the computer every time you step away, etc. 
 
 For this coming week, I'll be working on everything that doesn't need the testing environment, but some things may still need a little bit from the testing environment, like screenshots of basic computer things. 
+
+### Week 06 Reflection
+We've got a few different documents going for our guide, at least, so that's good. We also made some decisions about how exactly we'd like to do the project in terms of the testing environment. Any progress at this point is good progress, even if it's not where we need to be.
+
+I believe we've still got to work on our team cohesion, but we're at least going to be meeting more often now.
+
+For the next week, I will be trying to get some more work done for this class specifically. All of my other classes are doing good, so I don't think I will be worrying about those as much.
