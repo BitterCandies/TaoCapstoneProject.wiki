@@ -33,3 +33,12 @@ We've got a few different documents going for our guide, at least, so that's goo
 I believe we've still got to work on our team cohesion, but we're at least going to be meeting more often now.
 
 For the next week, I will be trying to get some more work done for this class specifically. All of my other classes are doing good, so I don't think I will be worrying about those as much.
+
+### Week 07 Reflection
+Besides having compiled all of our current research and some new research into a research document, I also added and organized the System Administrator Guide with sections for each chapter of the video and the different subtopics that would need to be covered. What is currently on the Sys-Admin guide is by no means the final product script, but will certainly aid us in adding more for this portion of the guide as it is the most complicated one to do. The End-User guide will be much simpler and easier to finish and honestly by the end of Sprint 3, it should be completely finished with the Sys-Admin guide having gone through a few revisions along the way and also be nearly finished.
+
+In terms of issues, we were unable to meet as a team this week due to sudden scheduling conflicts. While the entire team doesn't need to be there, we decided to work asynchronously and probably got more work done this week than the previous ones, ironically.
+
+I think I finally have a better personal footing in this project. I'm feeling much better about being forward and pushing it along, although I will still be extremely mindful of my teammate's opinions, thoughts, and work. There are no conflicts at all, of course, I will just be working on it and will ask for feedback from them instead of taking too long deciding on something to do.
+
+Over spring break and for the next few weeks, especially all of sprint 3, I will put forth my best efforts to reach our goals before Sprint 4.
