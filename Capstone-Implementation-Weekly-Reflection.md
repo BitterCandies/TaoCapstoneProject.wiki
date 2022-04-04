@@ -54,3 +54,8 @@ Regarding the next 2 weeks of Sprint 3, I think I want to focus more on capturin
 We've acquired the microphones to record things with, so the next steps are to actually record them. We tested the microphones on Thursday during a group meeting, but one of us has been out because they've been extremely ill. We've devised a plan where all four of us record ourselves reading off the entirety of each video guide and then we'll pick and choose from each other's recordings to see whose is best for the section. I think we're all connected and professional enough to be able to make group decisions and critique each other's recordings without anyone being offended.
 
 I think this is coming along nicely and hopefully we'll get the recordings done by the end of the sprint, specifically, I will be trying to work on it on Wednesday. I'm going to work as much as I can to get visuals for the videos because I think it would be easier to read things over the visuals rather than attempt to match visuals to the audio. 
+
+### Week 10 Reflection
+Things slowed down a bit, but Louis is editing for the videos so that's that. There's still work to be done on the VMs, or so I believe. If they've done anything else, they have not communicated about it. I still think all of this is do-able. The recording equipment has been returned and I don't believe we used it quite enough, so I'll try to use my home microphone for any additional recordings we'll need. 
+
+Overall, I don't really have any description for skills acquired or strengthened or lessons learned. I do think, however, that I will propose we attempt to meet twice a week for this upcoming sprint, but it may be difficult to schedule as they have more work than I do. It was slow this week.
