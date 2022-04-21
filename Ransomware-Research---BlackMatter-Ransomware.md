@@ -39,6 +39,12 @@ Defense Evasion
 
 >BlackMatter is considered double extortion ransomware like DarkSide because it not only encrypts your data files to stop you from using them, but it also steals those files for itself, so that it can threaten you with their release if you don't pay the attackers. The BlackMatter ransomware group demands $5.9 million to decrypt files.
 
+![BlackMatter1](https://github.com/BitterCandies/TaoCapstoneProject/blob/main/blackmatter1.png)
+
+![BlackMatter2](https://github.com/BitterCandies/TaoCapstoneProject/blob/main/blackmatter2.png)
+
+![BlackMatter3](https://github.com/BitterCandies/TaoCapstoneProject/blob/main/blackmatter3.png)
+
 >The ransomware will execute the following command to get full access to the drive for encrypting files and other things.
 
 `icacls "<DriveLetter>:\*" /grant Everyone: F /T /C /Q`
