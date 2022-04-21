@@ -11,6 +11,7 @@ My fellow team members are [William Atwood](https://github.com/Awesomehood), [Co
 ### [Ransomware Defense Design Project 2 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Design-Project-2-Demonstration)
 ### [Abstract, Problem, and Purpose](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Abstract,-Problem,-and-Purpose)
 ## Capstone Implementation - 412
+### [Ransomware Research BlackMatter Ransomware](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Research---BlackMatter-Ransomware)
 ### [Capstone Implementation Weekly Reflection](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Capstone-Implementation-Weekly-Reflection)
 ### [Ransomware Defense Sprint 1 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Sprint-1-Demonstration)
 ### [Ransomware Defense Sprint 2 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Design-Project-2-Demonstration)
