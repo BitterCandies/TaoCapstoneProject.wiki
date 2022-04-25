@@ -67,3 +67,8 @@
 
 ### Week 12 Reflection
 > Overall slowed down since last time because of that stomach bug and other illnesses the others are dealing with. I’ll be doing work this week on the system administrator video. I made that rough draft of the end user video and the others appear to like it. The only concern is the audio quality because the audio quality of the draft was not good, so one of them may re-record the audio, which I simply read from the speaker notes of the presentation I made for it. Once that is squared away, I’ll asd closed captions. If they stuck to the script it will be easier but I don’t mind if they want to change any of it.
+
+### Week 13 Reflection
+> Wow did things get done this week. We did a test of Wannacry on a safely isolated VM. We polished the system administrator guide script/presentation slides, and we also made the presentation slides for our full class presentation on Monday 5/2. The end-user video is pretty much done if I'm being honest, although Louis and the others would like to do recordings with more rented recording equipment to splice together the audio and have the video be more polished, which is totally fine by me. We did send a draft of the end-user video to Joe Williams and he responded that he loved it. We also each did our individual ransomware researches. Louis researched Cryptolocker, I researched BlackMatter, Colton researched Wannacry, and William researched Babuk. We'll stick with the footage we have of the Wannacry test. 
+
+> Overall, a successful week and this next week, we'll be recording the system administrator video and polishing everything up and we'll be ready to go by Monday and beyond for any presentations we need to do. 
