@@ -82,3 +82,4 @@ Impact
 >The ransomware attacks use COM to delete volume shadow copies to prevent the recovery of a corrupted system.
 
 Source - [Picus Security](https://www.picussecurity.com/resource/blog/blackmatter-ransomware-analysis-ttps-and-iocs )
+Unreferenced, yet a deeper look into BlackMatter - [InfoSec Institute](https://resources.infosecinstitute.com/topic/a-full-analysis-of-the-blackmatter-ransomware/)
