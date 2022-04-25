@@ -80,3 +80,5 @@ Impact
 >BlackMatter uses Salsa20 to encrypt files and RSA to encrypt Salsa20 keys. There is no public BlackMatter ransomware decryption tool at this point.
 
 >The ransomware attacks use COM to delete volume shadow copies to prevent the recovery of a corrupted system.
+
+Source - [Picus Security](https://www.picussecurity.com/resource/blog/blackmatter-ransomware-analysis-ttps-and-iocs )
