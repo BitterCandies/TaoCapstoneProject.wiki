@@ -20,6 +20,10 @@
 | | A statistical source that can help us understand the gravity of ransomware in the past few years. |
 | [10](https://www-statista-com.cobalt.champlain.edu/statistics/1246438/ransomware-attacks-by-country/) | [Share of organizations in selected countries hit by ransomware attacks in the last year as of February 2021](https://www-statista-com.cobalt.champlain.edu/statistics/1246438/ransomware-attacks-by-country/).
 | | A second source for ransomware statistics. |
+| [11](https://www.picussecurity.com/resource/blog/blackmatter-ransomware-analysis-ttps-and-iocs) | [BlackMatter Ransomware Analysis, TTPs and IOCs](https://www.picussecurity.com/resource/blog/blackmatter-ransomware-analysis-ttps-and-iocs)
+| | An in-depth analysis of the BlackMatter Ransomware tactics, techniques, and procedures, along with its indiciators of compromise. |
+| [12](https://resources.infosecinstitute.com/topic/a-full-analysis-of-the-blackmatter-ransomware/) | [A full analysis of the BlackMatter ransomware](https://resources.infosecinstitute.com/topic/a-full-analysis-of-the-blackmatter-ransomware/)
+| | Farther than the previous citation, a full analysis of BlackMatter. |
 
 | | Design Project 1 Citations |
 |-|-|
