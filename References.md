@@ -35,7 +35,7 @@
 | [14](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) | [Ransomware attacks on US businesses cost $20.9bn in 2020](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) |
 | | Here is an article with a good number of ransomware statistics regarding attacks and money costs in 2020, along with some statistics about 2021. |
 
-| | End User Guide Citations |
+| | End User Guide Additional Citations |
 | - | - |
 | [15](https://www.cognyte.com/blog/ransomware_2021/) | [Ransomware attack statistics 2021 - Growth & Analysis](https://www.cognyte.com/blog/ransomware_2021/) |
 | | This source was used to add statistics to the end user guide. | 
@@ -43,13 +43,13 @@
 | | Design Project 1 Citations |
 |-|-|
 | [Countermeasures Citations](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/2) | [Github Issue - Tao](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/2) |
-| | [Countermeasures for Ransomware](https://www.proofpoint.com/us/blog/security-awareness-training/countermeasures-ransomware) |
+| Used in Sys-Admin Guide | [Countermeasures for Ransomware](https://www.proofpoint.com/us/blog/security-awareness-training/countermeasures-ransomware) |
 | | This page provides a more detailed list of countermeasures, as it includes terminology more suited for those already dabbling in cybersecurity. |
-| | [Ransomware: Facts, Threats, and Countermeasures](https://www.cisecurity.org/blog/ransomware-facts-threats-and-countermeasures/) |
+| Used in Sys-Admin Guide | [Ransomware: Facts, Threats, and Countermeasures](https://www.cisecurity.org/blog/ransomware-facts-threats-and-countermeasures/) |
 | | This page is more open to those just learning about cybersecurity. It includes a baseline bullet point list of countermeasures and covers different perspectives of ransomware defense. |
 | [WannaCry Citations](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/3) | [Github Issue - Colton](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/3) |
 | | [What is WannaCry?](https://www.avast.com/c-wannacry) |
-| | [WannaCry Ransomware using SMB Vulnerability](https://digital.nhs.uk/cyber-alerts/2017/cc-1411) |
+| Used in Sys-Admin Guide | [WannaCry Ransomware using SMB Vulnerability](https://digital.nhs.uk/cyber-alerts/2017/cc-1411) |
 | | These 2 sources for WannaCry go in depth on all of the known information about WannaCry, including what it is, how it spreads, who it affected, how to defend oneself, and its current state. |
 | | [What is WannaCry/WanaCrypt0r?](https://us-cert.cisa.gov/sites/default/files/FactSheets/NCCIC%20ICS_FactSheet_WannaCry_Ransomware_S508C.pdf) |
 | | This page is a summarized report on WannaCry by the National Cybersecurity and Communications Integration Center |
@@ -58,5 +58,5 @@
 | [Indicators of Compromise Citations](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/4) | [Github Issue - Louis](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/4) |
 | | [Indicators of Compromise Associated with OnePercent Group Ransomware](https://www.ic3.gov/Media/News/2021/210823.pdf) |
 | | FBI release on group OnePercent's ransomware indicators of compromise. |
-| | [Security+: How to identify Indicators of Compromise and differentiate different types of malware (updated 2021)](https://resources.infosecinstitute.com/certification/security-how-to-identify-indicators-of-compromise-and-differentiate-different-types-of-malware/) |
+| Used in Sys-Admin Guide | [Security+: How to identify Indicators of Compromise and differentiate different types of malware (updated 2021)](https://resources.infosecinstitute.com/certification/security-how-to-identify-indicators-of-compromise-and-differentiate-different-types-of-malware/) |
 | | Security + report on common IOCs |
