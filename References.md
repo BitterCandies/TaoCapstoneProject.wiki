@@ -35,6 +35,11 @@
 | [14](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) | [Ransomware attacks on US businesses cost $20.9bn in 2020](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) |
 | | Here is an article with a good number of ransomware statistics regarding attacks and money costs in 2020, along with some statistics about 2021. |
 
+| | End User Guide Citations |
+| - | - |
+| [15](https://www.cognyte.com/blog/ransomware_2021/) | [Ransomware attack statistics 2021 - Growth & Analysis](https://www.cognyte.com/blog/ransomware_2021/) |
+| | This source was used to add statistics to the end user guide. | 
+
 | | Design Project 1 Citations |
 |-|-|
 | [Countermeasures 1](https://www.proofpoint.com/us/blog/security-awareness-training/countermeasures-ransomware) | [Countermeasures for Ransomware](https://www.proofpoint.com/us/blog/security-awareness-training/countermeasures-ransomware) |
