@@ -5,12 +5,13 @@ BlackMatter Target Cases:
 * Multiple U.S. critical infrastructures
 * Olympus (Japanese Tech Giant)
 
-Initial Access
+Summary
+> Overall, there are a few important things to note about BlackMatter. The first is that it's a recent ransomware program. It launched in July of 2021 and while it's been a year since, it's still extremely relevant. This is what ransomware today looks like. It is not old and outdated, it is the here and now. Second to note is the fact that it uses **pre-compromised credentials**. The means it relies on credentials that have already been leaked somehow. Whether it be someone from inside the company giving away their credentials, or if the attackers used phishing tactics or social engineering. This means that it's more important than ever that all businesses teach all of their staff the awareness they need. BlackMatter also moves laterally by using network shares. This means that businesses should also prioritize the use of least privilege and network segmentation. 
 
+Initial Access
 > BlackMatter specializes in defense evasion, meaning that it focuses mostly on remaining either undetected on target systems or un-catchable. It starts by using pre-compromised valid user accounts to then exploit vulnerabilities on web servers.
 
 Execution
-
 > Utilizes Windows API by loading system DLLs like Kernel.dll and ntdll.dll. It also uses a WMI query like
 
 `SELECT * FROM Win32_ShadowCopy`
@@ -18,15 +19,12 @@ Execution
 > to find volume shadow copies.
 
 Persistence
-
 > BlackMatter utilizes RunOnce registry keys to add their malicious code to the list of programs that are meant to run every time a user logs into the device. If it runs every time the second the user logs in, the malicious attackers can maintain their presence.
 
 Privilege Escalation
-
 > It also uses CreateRemoteThread and other API functions to add shellcode to the svchost.exe process with SYSTEM privilege. It will also copy access tokens from the explorer.exe process.
 
 Defense Evasion
-
 > BlackMatter may use various methods like stopping services or modifying registry keys to stop security controls. This would be as simple as killing the Windows Defender service and shutting off its registry key. Remember from above that registry keys may be used to run the program at start. So if the attackers modify the registry key, they can disable security services from running at start.
 
 > They use a special code to detect debuggers. If they find any program running in debugging mode, the BlackMatter service will crash itself so it can't be analyzed. It uses the ZwSetInformationThreat routine, a routine that sets the priority of a thread. It can then use HideThreadFromDebugger to stop debuggers from receiving events from threads that have that API called on them.
@@ -50,11 +48,9 @@ Defense Evasion
 `icacls "<DriveLetter>:\*" /grant Everyone: F /T /C /Q`
 
 Credential Access
-
 >After accessing a system and elevating privileges, BlackMatter will take additional credentials using the Local Security Authority Subsystem Service (LSASS).
 
 Discovery
-
 >Query Registry - The ransomware queries the value of MachineGuid in the HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography to keep track of all infected machines and avoid overlapping its presence on a single machine.
 
 >Process Discovery - BlackMatter uses NtQuerySystemInformation function to find processes in the system. This is to find the explorer.exe and duplicate its token (as mentioned above).
@@ -64,19 +60,15 @@ Discovery
 >Overall, BlackMatter combs through the entire system to get a feel for what its victim has on that device. It goes through other things like File & Directory, Remote System, and System Information discovery.
 
 Lateral Movement
-
 >BlackMatter will additionally list network shares using srvscv.NetShareEnumAll MSRPC to discover the shares via SMB. This not only allows it to encrypt all found shares but use them to find the other devices the shares are connected to and move across the network.
 
 Command and Control (C&C or C2)
-
 >The ransomware encrypts the data sent to the command and control server by using AES, and attackers often attempt to mimic real traffic to hide their actions.
 
 Exfiltration
-
 >BlackMatter uses HTTP POST requests for when the collected data is being exfiltrated to the C2 server.
 
 Impact
-
 >BlackMatter uses Salsa20 to encrypt files and RSA to encrypt Salsa20 keys. There is no public BlackMatter ransomware decryption tool at this point.
 
 >The ransomware attacks use COM to delete volume shadow copies to prevent the recovery of a corrupted system.
