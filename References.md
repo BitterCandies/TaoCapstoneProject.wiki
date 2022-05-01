@@ -1,3 +1,5 @@
+_This page does not include the citations for the General Ransomware Research Page_
+
 | | Citations |
 | -- | -- |
 | [1](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3167132.3167304) | [Ransomware prevention using application authentication-based file access control](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3167132.3167304). 
