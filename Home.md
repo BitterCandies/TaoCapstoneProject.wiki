@@ -16,3 +16,4 @@ My fellow team members are [William Atwood](https://github.com/Awesomehood), [Co
 ### [Ransomware Defense Sprint 1 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Sprint-1-Demonstration)
 ### [Ransomware Defense Sprint 2 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Design-Project-2-Demonstration)
 ### [Ransomware Defense Sprint 3 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Sprint-3-Demonstration)
+### [Ransomware Defense Sprint 4 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Sprint-4-Demonstration)
