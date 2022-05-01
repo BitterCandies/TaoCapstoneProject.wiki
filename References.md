@@ -24,6 +24,10 @@
 | | An in-depth analysis of the BlackMatter Ransomware tactics, techniques, and procedures, along with its indiciators of compromise. |
 | [12](https://resources.infosecinstitute.com/topic/a-full-analysis-of-the-blackmatter-ransomware/) | [A full analysis of the BlackMatter ransomware](https://resources.infosecinstitute.com/topic/a-full-analysis-of-the-blackmatter-ransomware/)
 | | Farther than the previous citation, a full analysis of BlackMatter. |
+| [13](https://security.berkeley.edu/faq/ransomware/) | [Frequently Asked Questions - Ransomware](https://security.berkeley.edu/faq/ransomware/) |
+| | This page has a general description of ransomware and ways to  deal with it. It's a very low-tech article for those who may not fully understand. |
+| [14](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) | [Ransomware attacks on US businesses cost $20.9bn in 2020](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) |
+| | Here is an article with a good number of ransomware statistics regarding attacks and money costs in 2020, along with some statistics about 2021. |
 
 | | Design Project 1 Citations |
 |-|-|
