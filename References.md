@@ -42,19 +42,21 @@
 
 | | Design Project 1 Citations |
 |-|-|
-| [Countermeasures 1](https://www.proofpoint.com/us/blog/security-awareness-training/countermeasures-ransomware) | [Countermeasures for Ransomware](https://www.proofpoint.com/us/blog/security-awareness-training/countermeasures-ransomware) |
+| [Countermeasures Citations](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/2) | [Github Issue - Tao](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/2) |
+| | [Countermeasures for Ransomware](https://www.proofpoint.com/us/blog/security-awareness-training/countermeasures-ransomware) |
 | | This page provides a more detailed list of countermeasures, as it includes terminology more suited for those already dabbling in cybersecurity. |
-| [Countermeasures 2](https://www.cisecurity.org/blog/ransomware-facts-threats-and-countermeasures/) | [Ransomware: Facts, Threats, and Countermeasures](https://www.cisecurity.org/blog/ransomware-facts-threats-and-countermeasures/) |
+| | [Ransomware: Facts, Threats, and Countermeasures](https://www.cisecurity.org/blog/ransomware-facts-threats-and-countermeasures/) |
 | | This page is more open to those just learning about cybersecurity. It includes a baseline bullet point list of countermeasures and covers different perspectives of ransomware defense. |
-| [WannaCry 1](https://www.avast.com/c-wannacry) | [What is WannaCry?](https://www.avast.com/c-wannacry) |
-| | |
-| [WannaCry 2](https://digital.nhs.uk/cyber-alerts/2017/cc-1411) | [WannaCry Ransomware using SMB Vulnerability](https://digital.nhs.uk/cyber-alerts/2017/cc-1411) |
+| [WannaCry Citations](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/3) | [Github Issue - Colton](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/3) |
+| | [What is WannaCry?](https://www.avast.com/c-wannacry) |
+| | [WannaCry Ransomware using SMB Vulnerability](https://digital.nhs.uk/cyber-alerts/2017/cc-1411) |
 | | These 2 sources for WannaCry go in depth on all of the known information about WannaCry, including what it is, how it spreads, who it affected, how to defend oneself, and its current state. |
-| [WannaCry 3](https://us-cert.cisa.gov/sites/default/files/FactSheets/NCCIC%20ICS_FactSheet_WannaCry_Ransomware_S508C.pdf) | [What is WannaCry/WanaCrypt0r?](https://us-cert.cisa.gov/sites/default/files/FactSheets/NCCIC%20ICS_FactSheet_WannaCry_Ransomware_S508C.pdf) |
+| | [What is WannaCry/WanaCrypt0r?](https://us-cert.cisa.gov/sites/default/files/FactSheets/NCCIC%20ICS_FactSheet_WannaCry_Ransomware_S508C.pdf) |
 | | This page is a summarized report on WannaCry by the National Cybersecurity and Communications Integration Center |
-| [WannaCry 4](https://nvd.nist.gov/vuln/detail/CVE-2017-0143) | [CVE-2017-0143 Detail](https://nvd.nist.gov/vuln/detail/CVE-2017-0143) |
+| | [CVE-2017-0143 Detail](https://nvd.nist.gov/vuln/detail/CVE-2017-0143) |
 | | A NIST page which lists the affected software configurations relating to WannaCry |
-| [Indicators of Compromise 1](https://www.ic3.gov/Media/News/2021/210823.pdf) | [Indicators of Compromise Associated with OnePercent Group Ransomware](https://www.ic3.gov/Media/News/2021/210823.pdf) |
+| [Indicators of Compromise Citations](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/4) | [Github Issue - Louis](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/4) |
+| | [Indicators of Compromise Associated with OnePercent Group Ransomware](https://www.ic3.gov/Media/News/2021/210823.pdf) |
 | | FBI release on group OnePercent's ransomware indicators of compromise. |
-| [Indicators of Compromise 2](https://resources.infosecinstitute.com/certification/security-how-to-identify-indicators-of-compromise-and-differentiate-different-types-of-malware/) | [Security+: How to identify Indicators of Compromise and differentiate different types of malware (updated 2021)](https://resources.infosecinstitute.com/certification/security-how-to-identify-indicators-of-compromise-and-differentiate-different-types-of-malware/) |
+| | [Security+: How to identify Indicators of Compromise and differentiate different types of malware (updated 2021)](https://resources.infosecinstitute.com/certification/security-how-to-identify-indicators-of-compromise-and-differentiate-different-types-of-malware/) |
 | | Security + report on common IOCs |
