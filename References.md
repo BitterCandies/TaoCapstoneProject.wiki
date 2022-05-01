@@ -1,4 +1,4 @@
-| | The 10 Citations |
+| | Citations |
 | -- | -- |
 | [1](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3167132.3167304) | [Ransomware prevention using application authentication-based file access control](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3167132.3167304). 
 |  | This article suggests the use of a system called AntiBotics for Windows. It's not necessarily AntiBotics that would be the focus of looking at this source, but the concept it uses with the file access control. |
