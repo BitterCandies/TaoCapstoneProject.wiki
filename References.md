@@ -1,4 +1,4 @@
-| | Citation |
+| | The 10 Citations |
 | -- | -- |
 | [1](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3167132.3167304) | [Ransomware prevention using application authentication-based file access control](https://dl-acm-org.cobalt.champlain.edu/doi/10.1145/3167132.3167304). 
 |  | This article suggests the use of a system called AntiBotics for Windows. It's not necessarily AntiBotics that would be the focus of looking at this source, but the concept it uses with the file access control. |
@@ -20,10 +20,16 @@
 | | A statistical source that can help us understand the gravity of ransomware in the past few years. |
 | [10](https://www-statista-com.cobalt.champlain.edu/statistics/1246438/ransomware-attacks-by-country/) | [Share of organizations in selected countries hit by ransomware attacks in the last year as of February 2021](https://www-statista-com.cobalt.champlain.edu/statistics/1246438/ransomware-attacks-by-country/).
 | | A second source for ransomware statistics. |
+
+| | BlackMatter Ransomware Research Citations |
+| - | - |
 | [11](https://www.picussecurity.com/resource/blog/blackmatter-ransomware-analysis-ttps-and-iocs) | [BlackMatter Ransomware Analysis, TTPs and IOCs](https://www.picussecurity.com/resource/blog/blackmatter-ransomware-analysis-ttps-and-iocs)
 | | An in-depth analysis of the BlackMatter Ransomware tactics, techniques, and procedures, along with its indiciators of compromise. |
 | [12](https://resources.infosecinstitute.com/topic/a-full-analysis-of-the-blackmatter-ransomware/) | [A full analysis of the BlackMatter ransomware](https://resources.infosecinstitute.com/topic/a-full-analysis-of-the-blackmatter-ransomware/)
 | | Farther than the previous citation, a full analysis of BlackMatter. |
+
+| | Abstract, Problem, and Purpose Citations |
+| - | - |
 | [13](https://security.berkeley.edu/faq/ransomware/) | [Frequently Asked Questions - Ransomware](https://security.berkeley.edu/faq/ransomware/) |
 | | This page has a general description of ransomware and ways to  deal with it. It's a very low-tech article for those who may not fully understand. |
 | [14](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) | [Ransomware attacks on US businesses cost $20.9bn in 2020](https://www.comparitech.com/blog/information-security/ransomware-attacks-businesses-study/) |
