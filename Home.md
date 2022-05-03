@@ -15,9 +15,9 @@ Outcomes:
 * We differentiated guides for those with different levels of experience in technology and cyber.
 * [Final Products](https://drive.google.com/drive/folders/1pJIk4cC6pEIPNbLtu3wp_jnzlcMwsyha?usp=sharing)
 
-### [References](https://github.com/BitterCandies/TaoCapstoneProject/wiki/References)
-### [Group Repository](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki)
-### [Group Repository Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2)
+* [References](https://github.com/BitterCandies/TaoCapstoneProject/wiki/References)
+* [Group Repository](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki)
+* [Group Repository Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2)
 
 ## Capstone Design - Part One
 * [Potential Ideas](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Potential-Topic-Ideas)
