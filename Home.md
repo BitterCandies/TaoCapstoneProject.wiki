@@ -4,6 +4,8 @@ My fellow team members are [William Atwood](https://github.com/Awesomehood), [Co
 
 > The purpose of this project is to provide a guide for both end users and system administrators/IT professionals to help them in the vital and daunting task of ransomware defense. These guides will be geared for small businesses and the overall project will be handed over to the Leahy Center once complete, where it will be used as training for clients and Leahy Center staff. 
 
+**The testing performed was done in a safe environment, with no connection to any network. We are not responsible for any damages caused by attempting the content depicted in these guides.**
+
 Objectives:
 * Create a training beneficial for all members of an organization to learn about ransomware.
 * Create additional videos and written documentation that clients will also have access to.
