@@ -4,7 +4,19 @@ My fellow team members are [William Atwood](https://github.com/Awesomehood), [Co
 
 The purpose of this project is to provide a guide for both end users and system administrators/IT professionals to help them in the vital and daunting task of ransomware defense. These guides will be geared for small businesses and the overall project will be handed over to the Leahy Center once complete, where it will be used as training for clients and Leahy Center staff. 
 
+Objectives:
+* Create a training beneficial for all members of an organization to learn about ransomware.
+* Create additional videos and written documentation that clients will also have access to.
+* Demonstrate a real ransomware attack to show how it may look.
+
+Outcomes:
+* We created guides that included video form, written form, and presentation slide form.
+* We tested WannaCry ransomware in a safe environment and showcased it in the guides to help all users understand what ransomware activation looks like.
+* We differentiated guides for those with different levels of experience in technology and cyber.
+
 ### [References](https://github.com/BitterCandies/TaoCapstoneProject/wiki/References)
+### [Group Repository](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki)
+### [Group Repository Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2)
 
 ## Capstone Design - 410
 ### [Potential Ideas](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Potential-Topic-Ideas)
