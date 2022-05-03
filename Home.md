@@ -20,13 +20,13 @@ General Links
 * [Group Repository](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/wiki)
 * [Group Repository Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2)
 
-## Capstone Design - Part One
+### Capstone Design - Part One
 * [Potential Ideas](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Potential-Topic-Ideas)
 * [Ransomware Defense Decomposition](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Decomposition-of-Ransomware-Defense-for-Small-Organizations)
 * [Ransomware Defense Design Project 1 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Design-Project-1-Demonstration)
 * [Ransomware Defense Design Project 2 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Design-Project-2-Demonstration)
 * [Abstract, Problem, and Purpose](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Abstract,-Problem,-and-Purpose)
-## Capstone Implementation - Part Two
+### Capstone Implementation - Part Two
 * [Ransomware Research BlackMatter Ransomware](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Research---BlackMatter-Ransomware)
 * [Capstone Implementation Weekly Reflection](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Capstone-Implementation-Weekly-Reflection)
 * [Ransomware Defense Sprint 1 Demonstration](https://github.com/BitterCandies/TaoCapstoneProject/wiki/Ransomware-Defense-Sprint-1-Demonstration)
