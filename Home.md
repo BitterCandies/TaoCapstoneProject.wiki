@@ -2,7 +2,7 @@
 I'm a Computer Networking and Cyber Security major at Champlain College. This is a wiki for my Capstone project, taking place 2021-2022.
 My fellow team members are [William Atwood](https://github.com/Awesomehood), [Colton Hulce](https://github.com/ColtonHulce), and [Louis Najdek](https://github.com/LouisNajdek).
 
-The purpose of this project is to provide a guide for both end users and system administrators/IT professionals to help them in the vital and daunting task of ransomware defense. These guides will be geared for small businesses and the overall project will be handed over to the Leahy Center once complete, where it will be used as training for clients and Leahy Center staff. 
+> The purpose of this project is to provide a guide for both end users and system administrators/IT professionals to help them in the vital and daunting task of ransomware defense. These guides will be geared for small businesses and the overall project will be handed over to the Leahy Center once complete, where it will be used as training for clients and Leahy Center staff. 
 
 Objectives:
 * Create a training beneficial for all members of an organization to learn about ransomware.
